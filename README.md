@@ -205,3 +205,9 @@ terraform plan -var="public_subnet_cidr=10.0.5.0/24"
 ---
 
 Made by Cloud Talk Lab. Watch the matching video walkthrough on the Cloud Talk Lab YouTube channel.
+
+---
+
+## Part 2: Terraform Modules for Absolute Beginners (Hands-On)
+
+Ready for the next step? Open the [`part2-modules/`](./part2-modules/) folder to turn this VPC into your own reusable local Terraform module (`modules/simple-vpc/`), call it twice for `dev_vpc` and `prod_vpc`, and run `terraform init`, `plan`, `apply`, and `destroy` at $0 cost.
